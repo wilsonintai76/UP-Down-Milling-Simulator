@@ -1,0 +1,6 @@
+{
+  "name": "Up and Down Milling Simulator",
+  "description": "An interactive, educational simulator to help engineering students understand the mechanics, forces, and chip formation of Up (Conventional) and Down (Climb) milling processes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
