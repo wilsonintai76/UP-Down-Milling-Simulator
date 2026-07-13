@@ -13,7 +13,7 @@ export default function App() {
   // Core States
   const [rotation, setRotation] = useState<'cw' | 'ccw'>('cw');
   const [feedDirection, setFeedDirection] = useState<'left-to-right' | 'right-to-left'>('right-to-left');
-  const [speed, setSpeed] = useState<number>(1500); // RPM (500 to 3000)
+  const [speed, setSpeed] = useState<number>(75); // RPM (10 to 150)
   const [isPlaying, setIsPlaying] = useState<boolean>(true);
 
   // Derived Mode
@@ -213,16 +213,16 @@ export default function App() {
               <input
                 id="spindle-speed-slider"
                 type="range"
-                min="500"
-                max="3000"
-                step="50"
+                min="10"
+                max="150"
+                step="5"
                 value={speed}
                 onChange={(e) => setSpeed(Number(e.target.value))}
                 className="w-full accent-indigo-500 h-2 bg-slate-900 rounded-lg cursor-pointer"
               />
               <div className="flex justify-between text-[9px] text-slate-500 font-mono mt-1.5">
-                <span>500 RPM (Roughing)</span>
-                <span>3000 RPM (Finishing)</span>
+                <span>10 RPM (Slow)</span>
+                <span>150 RPM (Fast)</span>
               </div>
             </div>
           </section>
